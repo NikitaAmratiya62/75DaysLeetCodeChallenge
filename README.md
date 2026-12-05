@@ -89,6 +89,7 @@
 | [1539-kth-missing-positive-number](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1539-kth-missing-positive-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1572-matrix-diagonal-sum](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1572-matrix-diagonal-sum) |
+| [1584-min-cost-to-connect-all-points](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1584-min-cost-to-connect-all-points) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1672-richest-customer-wealth](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1732-find-the-highest-altitude) |
@@ -957,6 +958,7 @@
 | [1254-number-of-closed-islands](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1584-min-cost-to-connect-all-points](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1584-min-cost-to-connect-all-points) |
 ## Fermat's Little Theorem
 |  |
 | ------- |
@@ -968,6 +970,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1584-min-cost-to-connect-all-points) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -1001,4 +1004,20 @@
 |  |
 | ------- |
 | [0646-maximum-length-of-pair-chain](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0646-maximum-length-of-pair-chain) |
+## Minimum Spanning Tree
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1584-min-cost-to-connect-all-points) |
+## Prim's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1584-min-cost-to-connect-all-points) |
+## Kruskal's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1584-min-cost-to-connect-all-points) |
+## Borůvka's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1584-min-cost-to-connect-all-points) |
 <!---LeetCode Topics End-->
