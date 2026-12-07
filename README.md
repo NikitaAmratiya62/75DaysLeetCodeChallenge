@@ -43,6 +43,7 @@
 | [0238-product-of-array-except-self](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0283-move-zeroes) |
+| [0322-coin-change](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -516,6 +517,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
 | [0646-maximum-length-of-pair-chain](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0646-maximum-length-of-pair-chain) |
 | [0746-min-cost-climbing-stairs](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0746-min-cost-climbing-stairs) |
@@ -782,6 +784,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0226-invert-binary-tree) |
+| [0322-coin-change](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0322-coin-change) |
 | [1254-number-of-closed-islands](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1267-count-servers-that-communicate) |
 ## Binary Tree
@@ -1023,4 +1026,12 @@
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/1584-min-cost-to-connect-all-points) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
