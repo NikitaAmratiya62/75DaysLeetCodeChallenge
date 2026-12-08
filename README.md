@@ -47,6 +47,7 @@
 | [0347-top-k-frequent-elements](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0416-partition-equal-subset-sum](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0416-partition-equal-subset-sum) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -519,6 +520,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0518-coin-change-ii) |
 | [0646-maximum-length-of-pair-chain](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0646-maximum-length-of-pair-chain) |
@@ -1032,10 +1034,15 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0518-coin-change-ii) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/NikitaAmratiya62/75DaysLeetCodeChallenge/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
